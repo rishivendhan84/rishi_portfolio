@@ -27,12 +27,12 @@ const CHAPTERS = [
 /* Chapter IV lets the reader choose the order they meet the AI systems. */
 const AGENT_BEATS = {
   rag: {
-    text: 'The <b>production RAG chatbot</b> — deployed as a live widget, grounded in complex internal data with vector search and LangChain. It gives users <b>self-serve answers</b> to repetitive support questions. Don’t take the story’s word for it — interview it.',
+    text: 'The <b>production RAG chatbot</b>, deployed as a live widget, grounded in internal knowledge bases with pgvector and LangChain. It fields <b>30 to 150 questions a day</b> with self-serve answers to repetitive support questions. Don’t take the story’s word for it: interview it.',
     widget: 'chat',
     tags: ['RAG', 'Vector DBs', 'LangChain', 'Python'],
   },
   content: {
-    text: 'The <b>multi-platform content agent</b> — an autonomous multi-agent system. One prompt goes in; complete daily social posts come out. Images, copy, captions, hashtags — tailored separately for <b>8 platforms</b>.',
+    text: 'The <b>multi-platform content agent</b>: an autonomous multi-agent system. One prompt goes in; complete daily social posts come out. Images, copy, captions, hashtags, tailored separately for <b>8 platforms</b>, and a human approves before anything is published.',
     widget: 'platforms',
     tags: ['LangChain', 'LangGraph', 'n8n', 'Multi-agent'],
   },
@@ -100,7 +100,7 @@ function buildScript() {
     },
     {
       ch: 4,
-      text: 'One of them is, quite literally, a multiplayer game platform — he builds play, too. Collected along the way: four certifications, from generative AI to systems administration.',
+      text: 'The one still running is a <b>governed multi-agent system</b>: his own AI operating system on Claude Code and MCP, where every outward action waits for his approval and every step leaves an audit line. Another is, quite literally, a multiplayer game platform: he builds play, too. Collected along the way: four certifications, from generative AI to systems administration.',
       stats: [['3', 'independent projects'], ['4', 'certifications'], ['∞', 'curiosity']],
     },
 
@@ -114,7 +114,7 @@ function buildScript() {
     /* VII · The Unwritten Chapter */
     {
       ch: 6,
-      text: 'The story so far: <b>~4.5 years</b>. Two companies. A factory’s entire production planning digitized. Three AI systems working unsupervised. A toolkit that keeps growing.',
+      text: 'The story so far: <b>~4.5 years</b>. Two companies. A factory’s entire production planning digitized. Three AI systems on duty, and one governed agent system after hours. A toolkit that keeps growing.',
       stats: [['~4.5', 'years shipping'], ['35%', 'faster APIs'], ['9,000+', 'work orders'], ['3', 'AI systems live']],
     },
     { ch: 6, text: 'The next chapter is <b>unwritten</b>.<br/>It could start with a message.', end: true },
@@ -316,7 +316,7 @@ const WIDGETS = {
         </div>
         <button type="button" class="w-btn">Send the one prompt</button>
         <div class="w-platforms__grid">${P.map((p) => `<span>${p}</span>`).join('')}</div>
-        <span class="w-result" hidden>8 platform-native posts — images, copy, captions, hashtags. 0 manual steps</span>
+        <span class="w-result" hidden>8 platform-native posts: images, copy, captions, hashtags. Waiting for human approval</span>
       </div>`;
     const btn = root.querySelector('.w-btn');
     const chips = [...root.querySelectorAll('.w-platforms__grid span')];
@@ -511,7 +511,7 @@ export class PortfolioStory {
           <a href="mailto:rishivendhan.tech@gmail.com">rishivendhan.tech@gmail.com</a>
           <a href="https://www.linkedin.com/in/rishivendhan" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           <a href="https://github.com/rishivendhan84" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a href="/Rishi_Vendhan_Resume.docx" download>Résumé ↓</a>
+          <a href="/Rishi_Vendhan_Resume.pdf" download>Résumé ↓</a>
         </div>
         <div class="game__end-actions">
           <button class="game__start game__replay" type="button">↻ &nbsp;Read it again</button>

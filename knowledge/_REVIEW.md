@@ -35,3 +35,12 @@ Files starting with `_` are skipped by ingest. Ingest will also refuse any file 
 ## Site copy aligned (2026-10-15)
 
 The homepage, Story Mode (`src/story.js`) and Game Mode (`src/arcade.js`) no longer show "30 daily users", "30 people", "60-person team", or the RAG, SEO and CX figures, so the site and the bot tell the same story. Still on the site and open for Rishi: "The paper is gone." (Story Mode, Planning System chapter) and "Eliminated manual content production" / "0 manual steps" (content agent card).
+
+## December refresh (2026-12-08, Rishi's answers in session)
+
+- Audience: recruiters. Title now "Full Stack and Applied AI Engineer", matching the 12-08 referral resume.
+- Figures brought back on Rishi's word (match the resume): RAG 30 to 150 queries/day, SEO agent 15 h/week to under 30 min, CX analytics about 10 h/week saved.
+- Planning System kept exactly as before on Rishi's word (9,000+ work orders, digitized-handwritten framing), although the Proof Bank and the 12-08 Techism plan call the 9,000 test data.
+- Content agent now says a human approval gate sits before publishing (matches the resume); "0 manual steps" and "eliminated manual content production" removed.
+- Added: governed multi-agent system (generic description, no system or client names), events-business backstory, resume swapped to the 12-08 PDF.
+- Game Mode removed on Rishi's word ("not playable and interesting and also doesn't convey the purpose"): `src/arcade.js` and `src/arcade.css` deleted, launch buttons and styles gone. Story Mode stays.

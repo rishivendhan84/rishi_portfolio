@@ -40,7 +40,7 @@ No vector database: at 58 chunks an in-memory search is exact, free and has no c
 | Retrieval | hit@5 | MRR | Relevance gate correct |
 |---|---|---|---|
 | Keyword only (BM25 baseline) | 83% (25/30) | 0.698 | 78% (25/32) |
-| **Hybrid (BM25 + vectors, RRF)** | **100% (30/30)** | **0.804** | **100% (32/32)** |
+| **Hybrid (BM25 + vectors, RRF)** | **100% (30/30)** | **0.819** | **100% (32/32)** |
 | Hybrid, held-out questions written after tuning | 100% (2/2) | 1.000 | 100% (6/6) |
 
 | Answers (44 questions through the real endpoint) | Passed |

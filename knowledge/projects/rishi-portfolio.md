@@ -7,7 +7,7 @@ source: https://github.com/rishivendhan84/rishi_portfolio
 
 ## What it is
 
-Rishi's portfolio, built to read instantly for recruiters while showing front-end craft. Live at https://rishi-portfolio-orcin.vercel.app. Besides the standard sections it has a Story Mode and a Game Mode.
+Rishi's portfolio, built to read instantly for recruiters while showing front-end craft. Live at https://rishi-portfolio-orcin.vercel.app. Besides the standard sections it has a Story Mode.
 
 ## How it is built
 

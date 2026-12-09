@@ -234,19 +234,17 @@ if (track && !reduceMotion) {
   });
 }
 
-/* ---------- Story & Game modes (lazy-loaded, leave the site untouched) ---------- */
+/* ---------- Story mode (lazy-loaded, leaves the site untouched) ---------- */
 let activeMode = null;
 let modeLoading = false;
-const modeButtons = () => document.querySelectorAll('[data-story-launch], [data-game-launch]');
+const modeButtons = () => document.querySelectorAll('[data-story-launch]');
 
 async function launchMode(kind) {
   if (activeMode || modeLoading) return;
   modeLoading = true;
   modeButtons().forEach((b) => b.classList.add('is-loading'));
   try {
-    const Mode = kind === 'story'
-      ? (await import('./story.js')).PortfolioStory
-      : (await import('./arcade.js')).PortfolioArcade;
+    const Mode = (await import('./story.js')).PortfolioStory;
     closeMenu();
     lenis.stop();
     if (scene) scene.running = false;
@@ -269,9 +267,6 @@ async function launchMode(kind) {
 
 document.querySelectorAll('[data-story-launch]').forEach((btn) => {
   btn.addEventListener('click', () => launchMode('story'));
-});
-document.querySelectorAll('[data-game-launch]').forEach((btn) => {
-  btn.addEventListener('click', () => launchMode('game'));
 });
 
 /* ---------- Portfolio assistant (lazy-loaded on first open) ---------- */

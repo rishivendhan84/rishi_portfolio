@@ -15,19 +15,19 @@ An 8-module production planning platform that digitized a fully manual, handwrit
 
 ## Production RAG Chatbot (Different Hair)
 
-A RAG chatbot over complex internal data, built with vector database retrieval and LangChain in Python, and deployed as a live embeddable chat widget that gives users self-serve answers to repetitive support questions. A public demo of the widget: https://hc-chat-widget.vercel.app
+A production RAG chatbot over internal knowledge bases and storefront content, built with LangChain and pgvector retrieval in Python, and deployed as a live embeddable web widget. It fields 30 to 150 queries a day with accurate self-serve answers to repetitive support questions. A public demo of the widget: https://hc-chat-widget.vercel.app
 
 ## Multi-Platform Content Agent
 
-An autonomous multi-agent system that produces complete social posts (images, copy, captions and hashtags) from a single prompt, tailored separately for 8 platforms: Instagram, Facebook, YouTube, TikTok, LinkedIn, Pinterest, X and a blog. Stack: LangChain, LangGraph, n8n.
+A multi-agent system that produces complete social content packages (images, copy, captions and hashtags) from a single prompt, tailored separately for 8 platforms: Instagram, Facebook, YouTube, TikTok, LinkedIn, Pinterest, X and a blog. A human approval gate sits before anything is published. Stack: LangChain, LangGraph, n8n.
 
 ## SEO Analytics Agent
 
-An agent that ingests Google Search Console and GA4 data and delivers scheduled weekly SEO, AEO and GEO reports automatically. Stack: Python, n8n, GA4, Search Console.
+An agent that ingests Google Search Console and GA4 data and delivers weekly SEO, AEO and GEO reports, cutting a 15-hour weekly manual process to under 30 minutes. Stack: Python, n8n, GA4, Search Console.
 
 ## Email-Marketing Analytics (CX Analytix, B2B)
 
-A B2B analytics product that surfaces email campaign KPIs through live dashboards, giving clients real-time visibility into performance. Stack: Node.js, Python, PostgreSQL.
+A multi-tenant B2B email-marketing analytics product with live campaign KPI dashboards, customer segmentation, automated email workflows, survey management and SSO. It removed about 10 hours a week of manual reporting. Stack: Node.js, Python, PostgreSQL.
 
 ## Timesheet Automation
 
