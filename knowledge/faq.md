@@ -10,7 +10,7 @@ source: https://rishi-portfolio-orcin.vercel.app/#contact
 - Email: rishivendhan.tech@gmail.com
 - LinkedIn: https://www.linkedin.com/in/rishivendhan
 - GitHub: https://github.com/rishivendhan84
-- Resume: downloadable from the portfolio at https://rishi-portfolio-orcin.vercel.app/Rishi_Vendhan_Resume.docx
+- Resume: downloadable from the portfolio at https://rishi-portfolio-orcin.vercel.app/Rishi_Vendhan_Resume.pdf
 
 Email is the best way to reach him about roles or projects.
 
@@ -20,7 +20,7 @@ Chennai, India (UTC+5:30).
 
 ## Is he open to work?
 
-Yes. Rishi is available for full-stack and AI engineering roles.
+Yes. Rishi is available for full-stack and applied AI engineering roles.
 
 ## Questions the assistant cannot answer
 
